@@ -1,0 +1,23 @@
+# Secrets and generated data: never commit these
+.env
+cache/
+outputs/
+server_data/
+server_files/
+__pycache__/
+.venv/
+
+# The earlier, larger version of the sharing system, kept locally only
+_old_version/
+
+# Zip made for sending the code to teammates
+secure_share.zip
+
+# Keys must never be committed
+*.key
+*.pem
+keys/
+
+# Notebook and test leftovers
+.ipynb_checkpoints/
+.pytest_cache/

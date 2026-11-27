@@ -1,0 +1,11 @@
+# Building the dataset (make_dataset/)
+pandas
+requests
+keyring
+
+# The sharing system (secure_share/)
+cryptography
+pycryptodome
+
+# Tests
+pytest
